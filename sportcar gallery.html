@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Photo Gallery</title>
+    <link rel="stylesheet" href="sportcar gallery.css">
+</head>
+<body>
+    <header>
+        <h1>My Photo Gallery</h1>
+        <nav>
+            <ul class="nav-menu">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Landscapes</a></li>
+                <li><a href="#">Portraits</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main class="gallery-container">
+        <!-- Top Row - Rectangular Images with Descriptions -->
+        <h2 class="section-title">Luxury Cars</h2>
+        <div class="top-row">
+            <div class="image-card">
+                <img src="bmw.jpg" alt="BMW" class="rect-image">
+                <div class="image-description">
+                    <h3>BMW M Series</h3>
+                    <p>The ultimate driving machine with precision engineering.</p>
+                </div>
+            </div>
+            
+            <div class="image-card">
+                <img src="lambor.jpg" alt="Lamborghini" class="rect-image">
+                <div class="image-description">
+                    <h3>Lamborghini Aventador</h3>
+                    <p>Italian supercar with breathtaking performance.</p>
+                </div>
+            </div>
+            
+            <div class="image-card">
+                <img src="ferrari.png" alt="Ferrari" class="rect-image">
+                <div class="image-description">
+                    <h3>Ferrari 488 GTB</h3>
+                    <p>Scuderia Ferrari's masterpiece of speed and style.</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Bottom Row - Circular Images -->
+        <h2 class="section-title">Choose our best cars</h2>
+        <div class="bottom-row">
+            <!-- Each circle image links to its modal -->
+            <div class="circle-image-container">
+                <a href="#bmw-modal">
+                    <img src="bmw.jpg" alt="BMW" class="circle-image">
+                </a>
+                <p>BMW</p>
+            </div>
+            
+            <div class="circle-image-container">
+                <a href="#Lamdorghini-modal">
+                    <img src="lambor.jpg" alt="Lamdorghini" class="circle-image">
+                </a>
+                <p>Lamdorghini</p>
+            </div>
+            
+            <div class="circle-image-container">
+                <a href="#ferrari-modal">
+                    <img src="ferrari.png" alt="Ferrari" class="circle-image">
+                </a>
+                <p>ferrari</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal Sections -->
+    <div id="eagle-modal" class="modal">
+        <div class="modal-content">
+            <a href="#" class="close">&times;</a>
+            <img src="bmw.jpg" alt="Eagle" class="modal-image">
+            <div class="modal-text">
+                <h2>BMW</h2>
+                <p>A powerful eagle soaring through mountain ranges hunting for prey.</p>
+            </div>
+            <div class="modal-description">
+                <h3>Detailed Description</h3>
+                <p>The eagle is a majestic bird of prey found in mountainous regions. With incredible eyesight that's 4-8 times stronger than humans, they can spot prey from great distances. Their powerful talons can exert up to 400 psi of pressure, making them formidable hunters.</p>
+            </div>
+        </div>
+    </div>
+    
+    
+    <footer>
+        <p>&copy; 2023 Simple Photo Gallery</p>
+    </footer>
+</body>
+</html>
